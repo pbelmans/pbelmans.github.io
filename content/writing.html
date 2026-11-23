@@ -129,10 +129,15 @@ bare_content: true
     </ul>
 
     <p>This gives the following list of coauthors:
-    {{ range $index, $coauthor := sort hugo.Data.coauthors "name" }}
-    {{ if gt $index 0 }}, {{ end }}{{ with $coauthor.url }}<a href="{{ . }}">{{ end }}{{ $coauthor.name }}{{ with $coauthor.url }}</a>{{ end }}
-    {{ end }}
-    </p>
+    {{- /* The map keys give the alphabetical surname order. */ -}}
+    {{- $separator := " " -}}
+    {{- range hugo.Data.coauthors -}}
+      {{- $separator -}}
+      {{- with .url }}<a href="{{ . }}">{{ end -}}
+      {{- .name | htmlUnescape -}}
+      {{- with .url }}</a>{{ end -}}
+      {{- $separator = ", " -}}
+    {{- end -}}.</p>
 
     <h2>Editorial work</h2>
     <a id="spec"></a>
