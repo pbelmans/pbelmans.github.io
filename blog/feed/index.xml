@@ -5,9 +5,377 @@
     <description></description>
     <link>https://pbelmans.ncag.info/</link>
     <atom:link href="https://pbelmans.ncag.info/blog/feed/" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 11 Nov 2026 09:17:44 &#43;0000</pubDate>
-    <lastBuildDate>Wed, 11 Nov 2026 09:17:44 &#43;0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 15:04:28 &#43;0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:04:28 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
+    
+    <item>
+      <title>New paper: The generic division algebra of degree 5 has rational center</title>
+      <description>
+&lt;p&gt;One of my favourite open problems
+is the &lt;em&gt;rationality problem&lt;/em&gt;,
+surveyed excellently in
+Lieven&#39;s &lt;a href=&#34;https://doi.org/10.1007/BF02782846&#34;&gt;Centers of generic division algebras, the rationality problem 1965–1990&lt;/a&gt;.
+As you can tell, it has been a problem for quite some time now!
+This paper,
+and this problem,
+has been on my radar for some years now,
+and there have been (luckily short) periods
+where it was acting a bit like my &lt;a href=&#34;https://en.wikipedia.org/wiki/Moby_Dick_(whale)&#34;&gt;own white sperm whale&lt;/a&gt;
+(and I expect it has been for others, too).
+
+&lt;p&gt;My new paper, &lt;a href=&#34;https://arxiv.org/abs/2612.01836&#34;&gt;&lt;strong&gt;The generic division algebra of degree 5 has rational center&lt;/strong&gt;&lt;/a&gt;,
+settles the degree 5 case.
+Not sure where this fits in the narrative of &lt;em&gt;Moby-Dick&lt;/em&gt;, though.
+Also, I don&#39;t think Ishmael was using LLMs.
+Anyway, let me explain some things.
+
+&lt;h3&gt;The rationality problem&lt;/h3&gt;
+&lt;p&gt;We work over a field&amp;nbsp;$\mathbf{k}$,
+and want to consider a (transcendental) field extension,
+denoted&amp;nbsp;$\mathrm{Z}(n)$, for some&amp;nbsp;$n\in\mathbb{N}$.
+It can equivalently be defined as
+&lt;ul&gt;
+  &lt;li&gt;the center of the generic division algebra of degree $n$, or
+  &lt;li&gt;the multiplicative invariant field&amp;nbsp;$\mathbf{k}\bigl(A_{n-1}^{\otimes 2}\oplus U_n^{\oplus 2}\bigr)^{\mathfrak{S}_n}$
+    of the Procesi–Formanek lattice,
+    where&amp;nbsp;$U_n=\mathbb{Z}^n$ is the permutation lattice and&amp;nbsp;$A_{n-1}$ is its sublattice of vectors with coordinate sum zero, or
+  &lt;li&gt;the function field of certain quiver moduli.
+&lt;/ul&gt;
+&lt;p&gt;These are just my personal three favourite approaches,
+there are even more approaches to defining it.
+&lt;p&gt;Based on what he could prove for $n=2$, Procesi asked in 1965 the following question:
+&lt;p&gt;&lt;strong&gt;Question&lt;/strong&gt; (Procesi)
+&lt;em&gt;Is $\mathrm{Z}(n)$ rational over $\mathbb{C}$?&lt;/em&gt;
+&lt;p&gt;Here, rational is a synonym for purely transcendental.
+Using this synonym makes it possible to also use the following weaker notions of rationality:
+&lt;ul&gt;
+  &lt;li&gt;stably rational: it becomes rational after a purely transcendental extension
+  &lt;li&gt;retract rational: some nonempty open subset $U$ of a $\mathbb{C}$-variety
+    with function field $\mathrm{Z}(n)$ admits morphisms $U\to V\to U$ whose composite is $\mathrm{id}_U$,
+    where $V$ is open in affine space.
+&lt;/ul&gt;
+
+&lt;h3&gt;Earlier works&lt;/h3&gt;
+&lt;p&gt;The state of the art of rationality is nicely summarized in
+&lt;a href=&#34;https://doi.org/10.1007/BF02782846&#34;&gt;Centers of generic division algebras, the rationality problem 1965–1990&lt;/a&gt;.
+Let&#39;s adapt the overview table a bit and show it for all $n=2,\ldots,30$:
+
+&lt;style&gt;
+.rationality-overview {
+  margin: 0 auto 1em;
+  border-spacing: 2px;
+  text-align: center;
+}
+.rationality-overview th,
+.rationality-overview td {
+  padding: 0.2em clamp(0.2em, 1vw, 0.8em);
+}
+.rationality-overview td {
+  background-color: #e2f3df;
+}
+.rationality-overview td.open {
+  background-color: #e3effb;
+}
+.rationality-overview a {
+  color: #20558c;
+}
+&lt;/style&gt;
+
+&lt;table class=&#34;rationality-overview&#34;&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;col&#34;&gt;&lt;var&gt;n&lt;/var&gt;&lt;/th&gt;
+      &lt;th scope=&#34;col&#34;&gt;Rational&lt;/th&gt;
+      &lt;th scope=&#34;col&#34;&gt;Stably rational&lt;/th&gt;
+      &lt;th scope=&#34;col&#34;&gt;Retract rational&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;2&lt;/th&gt;
+      &lt;td&gt;&lt;a href=&#34;https://mathscinet.ams.org/mathscinet-getitem?mr=224657&#34;&gt;Procesi (1967)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;3&lt;/th&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1080/03081087908817278&#34;&gt;Formanek (1979)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;4&lt;/th&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(80)90184-2&#34;&gt;Formanek (1980)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+      &lt;td&gt;yes&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;5&lt;/th&gt;
+      &lt;td&gt;&lt;a href=&#34;https://arxiv.org/abs/2612.01836&#34;&gt;Belmans (2026)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;6&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;7&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;8&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;9&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;10&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;11&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;12&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;13&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;14&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;15&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;16&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;17&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;18&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;19&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;20&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;21&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;22&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;23&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;24&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;25&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;26&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;27&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;28&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;29&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman (1984)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;th scope=&#34;row&#34;&gt;30&lt;/th&gt;
+      &lt;td class=&#34;open&#34;&gt;open&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo (1990)&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt–Le Bruyn (1991)&lt;/a&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield (1992)&lt;/a&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;Note that the stably rational and retract rational entries
+really follow from combining two &lt;em&gt;foundational results&lt;/em&gt;:
+&lt;ul&gt;
+  &lt;li&gt;&lt;p&gt;In 1984, &lt;a href=&#34;https://doi.org/10.1007/BF02760515&#34;&gt;Saltman&lt;/a&gt;
+  proved that&amp;nbsp;$\mathrm{Z}(p)$ is retract rational for every prime&amp;nbsp;$p$.&lt;/p&gt;
+ &lt;li&gt;&lt;p&gt;In 1991, &lt;a href=&#34;https://doi.org/10.1007/BF01245071&#34;&gt;Bessenrodt and Le Bruyn&lt;/a&gt; proved that&amp;nbsp;$\mathrm{Z}(p)$ is stably rational for&amp;nbsp;$p=5,7$.&lt;/p&gt;
+&lt;/ul&gt;
+&lt;p&gt;with two &lt;em&gt;reduction results&lt;/em&gt; for coprime degrees&amp;nbsp;$a$ and&amp;nbsp;$b$:
+&lt;ul&gt;
+  &lt;li&gt;&lt;p&gt;In 1990, &lt;a href=&#34;https://doi.org/10.1007/BF01262607&#34;&gt;Katsylo&lt;/a&gt; showed that stable rationality in degrees&amp;nbsp;$a$ and&amp;nbsp;$b$
+    implies stable rationality in degree&amp;nbsp;$ab$.
+  &lt;li&gt;&lt;p&gt;In 1992, &lt;a href=&#34;https://doi.org/10.1016/0021-8693(92)90209-5&#34;&gt;Schofield&lt;/a&gt; proved that&amp;nbsp;$\mathrm{Z}(ab)$
+    is stably isomorphic to the fraction field of&amp;nbsp;$\mathrm{Z}(a)\otimes_{\mathbb{C}}\mathrm{Z}(b)$,
+    so retract rationality in the two factors suffices for retract rationality in their product degree.
+&lt;/ul&gt;
+&lt;p&gt;This explains everything that is in the table.
+The first two composite degrees in the table where retract rationality is known and stable rationality is open are&amp;nbsp;$22=2\cdot 11$ and&amp;nbsp;$26=2\cdot 13$.
+
+&lt;h3&gt;Degree 5&lt;/h3&gt;
+&lt;p&gt;But what about &lt;em&gt;rationality&lt;/em&gt;?
+Why are we stuck there?
+&lt;p&gt;I had been playing with LLMs on this problem,
+looking for a lattice that might prove rationality.
+And with the release of a new model,
+it suggested one that did the trick,
+explaining the (so far) only entry in the 21st century of that overview table.
+&lt;p&gt;As explained in the introduction
+(using a diagram I won&#39;t try to reproduce here),
+there are great results by
+Bessenrodt&amp;ndash;Le Bruyn,
+Lemire&amp;ndash;Lorenz
+and
+Lorenz&amp;ndash;Reichstein&amp;ndash;Rowen&amp;ndash;Saltman,
+which,
+taken together,
+suggest we are looking for a certain $\mathfrak{S}_5$-lattice of rank 26,
+to give us a stable comparison between
+two smaller multiplicative invariant fields,
+and that would imply rationality in degree 5.
+&lt;p&gt;The original suggestion by the LLM was completely ad hoc, void of any details, and impossible to understand.
+But then I found a precedent for part of the construction in work of
+my colleague
+&lt;a href=&#34;https://www.uu.nl/medewerkers/EJNLooijenga&#34;&gt;Eduard Looijenga&lt;/a&gt;,
+and his collaborator &lt;a href=&#34;https://www.math.uchicago.edu/~farb/&#34;&gt;Benson Farb&lt;/a&gt;
+on a &lt;a href=&#34;https://doi.org/10.5802/aif.3423&#34;&gt;seemingly completely unrelated topic&lt;/a&gt;.
+This way I could understand much better what was going on,
+as explained in the preprint!
+&lt;p&gt;Let me not reproduce the details of the construction though,
+the paper is not very long
+and contains all the details.
+However, let me point out a perspective which I did not include in the writeup,
+because it is a bit imprecise and speculative.
+&lt;h3&gt;Rambling about the interpretation&lt;/h3&gt;
+&lt;p&gt;The way I like to think about the rank-26 lattice
+that &lt;em&gt;just works&lt;/em&gt;
+is in terms of what I like to do with equivariant vector bundles on partial flag varieties.
+This category is not semisimple,
+but there is a semisimple subcategory
+of completely reducible bundles.
+The analogy isn&#39;t perfect,
+but in this $\mathfrak{S}_5$-setting,
+we have the (not semisimple)
+category of $\mathfrak{S}_5$-lattices,
+and the (semisimple) category of rational $\mathfrak{S}_5$-representations.
+&lt;p&gt;So far,
+all rationality constructions seem to have been restricted to
+an &#34;easy&#34; part of the category of $\mathfrak{S}_5$-lattices;
+by taking tensor operations and direct sums on standard lattices,
+namely the standard lattice $U_n=\mathbb{Z}^n$,
+the root lattice $A_{n-1}=\ker(\sum\colon U_n\to\mathbb{Z})$,
+and taking its dual $A_{n-1}^\vee$,
+or considering $\bigwedge^2A_{n-1}$.
+&lt;p&gt;The failure of semisimplicity shows up twice in the construction of the comparison lattice&amp;nbsp;$C$.
+It is the direct sum of&amp;nbsp;$\bigwedge^2 U_5\otimes\mathrm{sgn}$
+(this is one of those easy things to consider)
+and a lattice&amp;nbsp;$E$.
+The lattice&amp;nbsp;$E$ is a non-split extension of&amp;nbsp;$D$ by&amp;nbsp;$A_4^\vee$,
+and&amp;nbsp;$D$ is itself a non-split extension of&amp;nbsp;$\bigwedge^2 A_4$ by its sign twist.
+I feel compelled to suggest
+you try the &lt;a href=&#34;https://imgflip.com/memegenerator/Yo-Dawg-Heard-You&#34;&gt;Xzibit meme generator&lt;/a&gt;
+with something like &#34;yo dawg, I heard you like dual root lattices,
+so I extended your dual root lattice twice for you&#34;.
+&lt;p&gt;The problem then is that understanding the multiplicative invariant fields gets a bit harder,
+but we can find interesting maps of lattices
+that exhibit the appropriate subfields,
+after which it is a matter of constructing extra coordinates
+that make the stable equivalence manifest.
+This is the part that I have not managed to make trivial, sorry.
+It is simply an ad hoc computation to make this work.
+&lt;p&gt;So given that we have all these no-go results on using &#34;easy&#34; constructions of lattices,
+and we now have 1 &#34;less easy&#34; construction that works,
+can we go beyond $p=5$
+using other &#34;less easy&#34; constructions
+inspired by this one?
+I do not know!
+
+&lt;hr&gt;
+&lt;small&gt;I do realize now that I haven&#39;t written new paper blogposts
+  about 2 other papers that have been posted recently.
+  I will fix this soon!&lt;/small&gt;
+</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <link>https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/</link>
+      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/</guid>
+      
+      <category>mathematics</category>
+    </item>
     
     <item>
       <title>Keeping up with HomogeneousTools and Fanobase</title>
@@ -858,115 +1226,6 @@ It was indeed a direct inspection, but one must know which tools to use for the 
       <link>https://pbelmans.ncag.info/blog/2026/09/02/brauer-fano-threefolds/</link>
       <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/09/02/brauer-fano-threefolds/</guid>
       <category>Fano varieties</category>
-      <category>mathematics</category>
-    </item>
-    
-    <item>
-      <title>New paper: The hyperkähler period-index conjecture is false</title>
-      <description>
-&lt;p&gt;This post is about &lt;a href=&#34;https://arxiv.org/abs/2608.09436&#34;&gt;&lt;strong&gt;The hyperkähler period-index conjecture is false&lt;/strong&gt;&lt;/a&gt;,
-joint with James Hotchkiss.
-
-&lt;p&gt;If I were still posting fortnightly links,
-&lt;a href=&#34;https://arxiv.org/abs/2608.03684&#34;&gt;Alexander Perry: The period-index conjecture is false&lt;/a&gt;
-would have prominently featured,
-because it disproves (as the title suggests) the period-index conjecture,
-which is famously a theorem due to de Jong in dimension 2,
-with a beautiful proof.
-But Alex found counterexamples in every dimension at least 3,
-with some assistance from an LLM.
-&lt;h3&gt;The period-index conjecture&lt;/h3&gt;
-&lt;p&gt;To understand the statement of the period-index conjecture,
-let us consider a field $K$ of transcendence degree $d$
-over an algebraically closed field $k$.
-We attach two integers to a Brauer class $\alpha\in\mathop{\rm Br}(K)$:
-&lt;ul&gt;
-  &lt;li&gt;the &lt;em&gt;index&lt;/em&gt; $\mathop{\rm ind}(\alpha)$ (which measures the size of the unique division algebra in the Brauer class)
-  &lt;li&gt;the &lt;em&gt;period&lt;/em&gt; $\mathop{\rm per}(\alpha)$ (which is the order of $\alpha$ in the torsion abelian group $\mathop{\rm Br}(K)$)
-&lt;/ul&gt;
-&lt;p&gt;The &lt;strong&gt;period-index conjecture&lt;/strong&gt;,
-attributed to Colliot-Th&amp;eacute;l&amp;egrave;ne,
-then predicts that
-\[
-  \mathop{\rm ind}(\alpha)\mid\mathop{\rm per}(\alpha)^{d-1}.
-\]
-&lt;p&gt;Using a bit of Galois cohomology, one can prove that
-&lt;ul&gt;
-  &lt;li&gt;$\mathop{\rm per}(\alpha)\mid\mathop{\rm ind}(\alpha)$
-  &lt;li&gt;the period and the index have the same prime factors
-&lt;/ul&gt;
-&lt;p&gt;so certainly for every individual $\alpha$ there is &lt;em&gt;some&lt;/em&gt; exponent for which the index divides the corresponding power of the period.
-The conjecture claims there is a uniform bound, which is moreover given in terms of the transcendence degree.
-&lt;p&gt;As a special case of this we can consider
-a smooth projective variety $X$
-together with its function field $k(X)$,
-for which $\mathop{\rm Br}(X)\hookrightarrow\mathop{\rm Br}(k(X))$.
-Johan de Jong proved that it suffices to prove the period-index conjecture for $k(X)$
-for the classes in the image of this inclusion,
-the &lt;em&gt;unramified&lt;/em&gt; classes.
-&lt;p&gt;Alex constructed unramified classes in every dimension at least 3 which violate the period-index conjecture.
-
-&lt;h3&gt;The hyperkähler period-index conjecture&lt;/h3&gt;
-&lt;p&gt;Hyperkähler varieties
-(see also &lt;a href=&#34;https://hyperkaehler.info&#34;&gt;hyperkaehler.info&lt;/a&gt;)
-are a special kind of variety.
-They have rich geometry, strong constraints, and many tools to study them.
-In particular, their geometry is controlled to a large extent by $\mathrm{H}^2(X,\mathbb{Z})$,
-together with its &lt;a href=&#34;https://hyperkaehler.info/bbf&#34;&gt;Beauville&amp;ndash;Bogomolov&amp;ndash;Fujiki form&lt;/a&gt;.
-&lt;p&gt;Because of this, and various pieces of evidence,
-&lt;a href=&#34;https://arxiv.org/abs/2411.17604&#34;&gt;Huybrechts conjectured&lt;/a&gt; the &lt;em&gt;stronger&lt;/em&gt;
-&lt;strong&gt;hyperkähler period-index conjecture&lt;/strong&gt;,
-predicting that
-\[
-  \mathop{\rm ind}(\alpha)\mid\mathop{\rm per}(\alpha)^{(\dim X)/2}
-\]
-for unramified Brauer classes on smooth projective hyperkähler varieties.
-&lt;p&gt;Given that Alex started from an incorrect LLM-assisted counterexample,
-James and I independently tried constructing an LLM-assisted counterexample for the hyperkähler period-index conjecture,
-ending up with examples in different deformation types of hyperkähler fourfolds.
-Given the similarity in tools used (namely James&#39;s Hodge-theoretic index),
-it felt natural to write a joint paper.
-&lt;p&gt;So what are the counterexamples?
-First, observe that for the fourfolds we consider (whose integral cohomology is torsion-free)
-it is possible to write &lt;em&gt;every&lt;/em&gt; Brauer class
-in terms of $\mathrm{H}^2(X,\mathbb{Z})$,
-as $\mathop{\rm Br}(X)\cong(\mathrm{H}^2(X,\mathbb{Z})/\mathop{\rm NS}(X))\otimes\mathbb{Q}/\mathbb{Z}$.
-&lt;p&gt;Then it becomes a matter of writing down classes in the lattice,
-giving us the polarization,
-the Brauer class,
-and a way to check the conditions for our two obstruction lemmas.
-For more details one is referred to the paper.
-&lt;p&gt;The results are
-&lt;ul&gt;
-  &lt;li&gt;a period-2 Brauer class on certain hyperkähler fourfolds of type $\mathrm{Kum}^2$,
-    whose index is divisible by 8
-  &lt;li&gt;a period-2 Brauer class on certain hyperkähler fourfolds of type $\mathrm{K3}^{[2]}$,
-    whose index is divisible by 8
-  &lt;li&gt;a period-5 Brauer class on certain hyperkähler fourfolds of type $\mathrm{K3}^{[2]}$,
-    whose index is divisible by 125
-&lt;/ul&gt;
-&lt;p&gt;In each case the index is one factor too big:
-the conjecture predicts $\mathop{\rm ind}(\alpha)\mid 4$ resp. $\mathop{\rm ind}(\alpha)\mid 25$.
-The classical period-index conjecture only predicts $\mathop{\rm ind}(\alpha)\mid\mathop{\rm per}(\alpha)^3$,
-so these are not, as far as we know, counterexamples to it.
-&lt;p&gt;This construction lives just outside the known cases of the hyperkähler period-index conjecture:
-&lt;ul&gt;
-  &lt;li&gt;Huybrechts proved it for $X$ admitting a Lagrangian fibration,
-    for classes whose period is coprime to an integer depending on $X$.
-  &lt;li&gt;Huybrechts proved it for $X$ the Hilbert scheme of points on a K3 surface,
-    for &lt;em&gt;all&lt;/em&gt; classes,
-    with a variant for generalised Kummer varieties.
-  &lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2502.09774&#34;&gt;Hotchkiss&amp;ndash;Maulik&amp;ndash;Shen&amp;ndash;Yin&amp;ndash;Zhang&lt;/a&gt; proved it
-    for $X$ of $\mathrm{K3}^{[n]}$-type of Picard rank at least 2,
-    for non-special coprime classes.
-  &lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2512.15131&#34;&gt;Bottini&amp;ndash;Huybrechts&lt;/a&gt; removed the condition on the Picard rank,
-    and also cover the special coprime classes whose period is squarefree.
-&lt;/ul&gt;
-</description>
-      <pubDate>Tue, 11 Aug 2026 00:00:00 &#43;0000</pubDate>
-      <link>https://pbelmans.ncag.info/blog/2026/08/11/new-paper-hyperkaehler-period-index/</link>
-      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/08/11/new-paper-hyperkaehler-period-index/</guid>
-      <category>algebraic geometry</category>
       <category>mathematics</category>
     </item>
     
