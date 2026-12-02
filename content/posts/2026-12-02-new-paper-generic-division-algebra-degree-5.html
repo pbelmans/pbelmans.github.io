@@ -1,0 +1,367 @@
+---
+title: "New paper: The generic division algebra of degree 5 has rational center"
+date: 2026-12-02
+slug: new-paper-generic-division-algebra-degree-5
+type: post
+categories: [mathematics]
+tags: []
+author: Pieter Belmans
+---
+
+<p>One of my favourite open problems
+is the <em>rationality problem</em>,
+surveyed excellently in
+Lieven's <a href="https://doi.org/10.1007/BF02782846">Centers of generic division algebras, the rationality problem 1965–1990</a>.
+As you can tell, it has been a problem for quite some time now!
+This paper,
+and this problem,
+has been on my radar for some years now,
+and there have been (luckily short) periods
+where it was acting a bit like my <a href="https://en.wikipedia.org/wiki/Moby_Dick_(whale)">own white sperm whale</a>
+(and I expect it has been for others, too).
+
+<p>My new paper, <a href="https://arxiv.org/abs/2612.01836"><strong>The generic division algebra of degree 5 has rational center</strong></a>,
+settles the degree 5 case.
+Not sure where this fits in the narrative of <em>Moby-Dick</em>, though.
+Also, I don't think Ishmael was using LLMs.
+Anyway, let me explain some things.
+
+<h3>The rationality problem</h3>
+<p>We work over a field&nbsp;$\mathbf{k}$,
+and want to consider a (transcendental) field extension,
+denoted&nbsp;$\mathrm{Z}(n)$, for some&nbsp;$n\in\mathbb{N}$.
+It can equivalently be defined as
+<ul>
+  <li>the center of the generic division algebra of degree $n$, or
+  <li>the multiplicative invariant field&nbsp;$\mathbf{k}\bigl(A_{n-1}^{\otimes 2}\oplus U_n^{\oplus 2}\bigr)^{\mathfrak{S}_n}$
+    of the Procesi–Formanek lattice,
+    where&nbsp;$U_n=\mathbb{Z}^n$ is the permutation lattice and&nbsp;$A_{n-1}$ is its sublattice of vectors with coordinate sum zero, or
+  <li>the function field of certain quiver moduli.
+</ul>
+<p>These are just my personal three favourite approaches,
+there are even more approaches to defining it.
+<p>Based on what he could prove for $n=2$, Procesi asked in 1965 the following question:
+<p><strong>Question</strong> (Procesi)
+<em>Is $\mathrm{Z}(n)$ rational over $\mathbb{C}$?</em>
+<p>Here, rational is a synonym for purely transcendental.
+Using this synonym makes it possible to also use the following weaker notions of rationality:
+<ul>
+  <li>stably rational: it becomes rational after a purely transcendental extension
+  <li>retract rational: some nonempty open subset $U$ of a $\mathbb{C}$-variety
+    with function field $\mathrm{Z}(n)$ admits morphisms $U\to V\to U$ whose composite is $\mathrm{id}_U$,
+    where $V$ is open in affine space.
+</ul>
+
+<h3>Earlier works</h3>
+<p>The state of the art of rationality is nicely summarized in
+<a href="https://doi.org/10.1007/BF02782846">Centers of generic division algebras, the rationality problem 1965–1990</a>.
+Let's adapt the overview table a bit and show it for all $n=2,\ldots,30$:
+
+<style>
+.rationality-overview {
+  margin: 0 auto 1em;
+  border-spacing: 2px;
+  text-align: center;
+}
+.rationality-overview th,
+.rationality-overview td {
+  padding: 0.2em clamp(0.2em, 1vw, 0.8em);
+}
+.rationality-overview td {
+  background-color: #e2f3df;
+}
+.rationality-overview td.open {
+  background-color: #e3effb;
+}
+.rationality-overview a {
+  color: #20558c;
+}
+</style>
+
+<table class="rationality-overview">
+  <thead>
+    <tr>
+      <th scope="col"><var>n</var></th>
+      <th scope="col">Rational</th>
+      <th scope="col">Stably rational</th>
+      <th scope="col">Retract rational</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">2</th>
+      <td><a href="https://mathscinet.ams.org/mathscinet-getitem?mr=224657">Procesi (1967)</a></td>
+      <td>yes</td>
+      <td>yes</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td><a href="https://doi.org/10.1080/03081087908817278">Formanek (1979)</a></td>
+      <td>yes</td>
+      <td>yes</td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td><a href="https://doi.org/10.1016/0021-8693(80)90184-2">Formanek (1980)</a></td>
+      <td>yes</td>
+      <td>yes</td>
+    </tr>
+    <tr>
+      <th scope="row">5</th>
+      <td><a href="https://arxiv.org/abs/2612.01836">Belmans (2026)</a></td>
+      <td><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">6</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">7</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">8</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">9</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">10</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">11</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">12</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">13</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">14</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">15</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">16</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">17</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">18</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">19</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">20</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">21</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">22</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">23</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">24</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">25</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">26</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">27</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td class="open">open</td>
+    </tr>
+    <tr>
+      <th scope="row">28</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">29</th>
+      <td class="open">open</td>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF02760515">Saltman (1984)</a></td>
+    </tr>
+    <tr>
+      <th scope="row">30</th>
+      <td class="open">open</td>
+      <td><a href="https://doi.org/10.1007/BF01262607">Katsylo (1990)</a><br><a href="https://doi.org/10.1007/BF01245071">Bessenrodt–Le Bruyn (1991)</a></td>
+      <td><a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield (1992)</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Note that the stably rational and retract rational entries
+really follow from combining two <em>foundational results</em>:
+<ul>
+  <li><p>In 1984, <a href="https://doi.org/10.1007/BF02760515">Saltman</a>
+  proved that&nbsp;$\mathrm{Z}(p)$ is retract rational for every prime&nbsp;$p$.</p>
+ <li><p>In 1991, <a href="https://doi.org/10.1007/BF01245071">Bessenrodt and Le Bruyn</a> proved that&nbsp;$\mathrm{Z}(p)$ is stably rational for&nbsp;$p=5,7$.</p>
+</ul>
+<p>with two <em>reduction results</em> for coprime degrees&nbsp;$a$ and&nbsp;$b$:
+<ul>
+  <li><p>In 1990, <a href="https://doi.org/10.1007/BF01262607">Katsylo</a> showed that stable rationality in degrees&nbsp;$a$ and&nbsp;$b$
+    implies stable rationality in degree&nbsp;$ab$.
+  <li><p>In 1992, <a href="https://doi.org/10.1016/0021-8693(92)90209-5">Schofield</a> proved that&nbsp;$\mathrm{Z}(ab)$
+    is stably isomorphic to the fraction field of&nbsp;$\mathrm{Z}(a)\otimes_{\mathbb{C}}\mathrm{Z}(b)$,
+    so retract rationality in the two factors suffices for retract rationality in their product degree.
+</ul>
+<p>This explains everything that is in the table.
+The first two composite degrees in the table where retract rationality is known and stable rationality is open are&nbsp;$22=2\cdot 11$ and&nbsp;$26=2\cdot 13$.
+
+<h3>Degree 5</h3>
+<p>But what about <em>rationality</em>?
+Why are we stuck there?
+<p>I had been playing with LLMs on this problem,
+looking for a lattice that might prove rationality.
+And with the release of a new model,
+it suggested one that did the trick,
+explaining the (so far) only entry in the 21st century of that overview table.
+<p>As explained in the introduction
+(using a diagram I won't try to reproduce here),
+there are great results by
+Bessenrodt&ndash;Le Bruyn,
+Lemire&ndash;Lorenz
+and
+Lorenz&ndash;Reichstein&ndash;Rowen&ndash;Saltman,
+which,
+taken together,
+suggest we are looking for a certain $\mathfrak{S}_5$-lattice of rank 26,
+to give us a stable comparison between
+two smaller multiplicative invariant fields,
+and that would imply rationality in degree 5.
+<p>The original suggestion by the LLM was completely ad hoc, void of any details, and impossible to understand.
+But then I found a precedent for part of the construction in work of
+my colleague
+<a href="https://www.uu.nl/medewerkers/EJNLooijenga">Eduard Looijenga</a>,
+and his collaborator <a href="https://www.math.uchicago.edu/~farb/">Benson Farb</a>
+on a <a href="https://doi.org/10.5802/aif.3423">seemingly completely unrelated topic</a>.
+This way I could understand much better what was going on,
+as explained in the preprint!
+<p>Let me not reproduce the details of the construction though,
+the paper is not very long
+and contains all the details.
+However, let me point out a perspective which I did not include in the writeup,
+because it is a bit imprecise and speculative.
+<h3>Rambling about the interpretation</h3>
+<p>The way I like to think about the rank-26 lattice
+that <em>just works</em>
+is in terms of what I like to do with equivariant vector bundles on partial flag varieties.
+This category is not semisimple,
+but there is a semisimple subcategory
+of completely reducible bundles.
+The analogy isn't perfect,
+but in this $\mathfrak{S}_5$-setting,
+we have the (not semisimple)
+category of $\mathfrak{S}_5$-lattices,
+and the (semisimple) category of rational $\mathfrak{S}_5$-representations.
+<p>So far,
+all rationality constructions seem to have been restricted to
+an "easy" part of the category of $\mathfrak{S}_5$-lattices;
+by taking tensor operations and direct sums on standard lattices,
+namely the standard lattice $U_n=\mathbb{Z}^n$,
+the root lattice $A_{n-1}=\ker(\sum\colon U_n\to\mathbb{Z})$,
+and taking its dual $A_{n-1}^\vee$,
+or considering $\bigwedge^2A_{n-1}$.
+<p>The failure of semisimplicity shows up twice in the construction of the comparison lattice&nbsp;$C$.
+It is the direct sum of&nbsp;$\bigwedge^2 U_5\otimes\mathrm{sgn}$
+(this is one of those easy things to consider)
+and a lattice&nbsp;$E$.
+The lattice&nbsp;$E$ is a non-split extension of&nbsp;$D$ by&nbsp;$A_4^\vee$,
+and&nbsp;$D$ is itself a non-split extension of&nbsp;$\bigwedge^2 A_4$ by its sign twist.
+I feel compelled to suggest
+you try the <a href="https://imgflip.com/memegenerator/Yo-Dawg-Heard-You">Xzibit meme generator</a>
+with something like "yo dawg, I heard you like dual root lattices,
+so I extended your dual root lattice twice for you".
+<p>The problem then is that understanding the multiplicative invariant fields gets a bit harder,
+but we can find interesting maps of lattices
+that exhibit the appropriate subfields,
+after which it is a matter of constructing extra coordinates
+that make the stable equivalence manifest.
+This is the part that I have not managed to make trivial, sorry.
+It is simply an ad hoc computation to make this work.
+<p>So given that we have all these no-go results on using "easy" constructions of lattices,
+and we now have 1 "less easy" construction that works,
+can we go beyond $p=5$
+using other "less easy" constructions
+inspired by this one?
+I do not know!
+
+<hr>
+<small>I do realize now that I haven't written new paper blogposts
+  about 2 other papers that have been posted recently.
+  I will fix this soon!</small>

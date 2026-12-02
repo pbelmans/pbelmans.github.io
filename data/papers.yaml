@@ -370,6 +370,9 @@ preprints:
     coauthors:
       - reineke
     arxiv: "2610.22203"
+
+  - title: The generic division algebra of degree 5 has rational center
+    arxiv: "2612.01836"
 needingrevision:
   - title: Comparison of two constructions of noncommutative surfaces with exceptional collections of length 4
     coauthors:
