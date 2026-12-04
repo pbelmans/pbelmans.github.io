@@ -1,0 +1,146 @@
+---
+title: "New paper: Division algebras of degree 5 are cyclic"
+date: 2026-12-04
+slug: new-paper-division-algebras-degree-5-cyclic
+type: post
+categories: [mathematics]
+tags: []
+author: Pieter Belmans
+---
+
+<p>And we are back already,
+with <a href="https://arxiv.org/abs/2612.05994"><strong>Division algebras of degree 5 are cyclic</strong></a>,
+joint with <a href="https://cantate.be/">Michel Van den Bergh</a>.
+This time,
+it addresses an open problem I remember learning about as a first-year master's student in 2011,
+in a class of Jan Van Geel
+(who was also Michel's PhD supervisor in 1985;
+that's the Antwerp noncommutative algebraic geometry diaspora for you).
+Namely,
+<blockquote>
+  Are division algebras of prime degree necessarily cyclic?
+</blockquote>
+<p>This is a weird problem in my opinion.
+It had a positive answer only for $p=2,3$,
+and there are positive results over special fields.
+And that's about it.
+I remember thinking:
+how can we have all this beautiful machinery
+(the course was building towards the <a href="https://en.wikipedia.org/wiki/Norm_residue_isomorphism_theorem">Merkurjev&ndash;Suslin theorem</a>)
+but not be able to prove this?
+<p>Fast forward 15 years.
+When I shared an early draft of <a href="/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/">my previous paper</a>
+with Michel,
+he said something along the lines of
+"well, there is still the cyclicity problem, I recently tried looking for cyclicity witnesses in degree 5, to no avail".
+
+<h3>Cyclicity problem</h3>
+
+<p>Let's recall the problem.
+We take $D$ to be a central division algebra over a field $F$,
+of degree $n$.
+We call $D$ <em>cyclic</em>
+if it contains a maximal subfield $L$ such that $L/F$ is cyclic Galois,
+necessarily of degree $n$.
+More generally, allowing any Galois group gives a <em>crossed product</em>.
+For prime degree the two notions coincide,
+and Albert's cyclicity problem asks whether every division algebra of prime degree is cyclic.
+The <a href="https://doi.org/10.1007/s00031-011-9119-8">survey of Auel&ndash;Brussel&ndash;Garibaldi&ndash;Vishne</a>
+lists this as its very first problem.</p>
+
+<p>The first cases are classical:</p>
+<ul>
+  <li>Degree $2$ means quaternion algebras.</li>
+  <li><a href="https://doi.org/10.1090/S0002-9947-1921-1501164-3">Wedderburn proved cyclicity in degree $3$ in 1921</a>.</li>
+  <li>Already in degree $4$, there are noncyclic division algebras,
+    although <a href="https://doi.org/10.2307/1989383">Albert proved in 1929 that they are all crossed products</a>.</li>
+  <li>In a striking result from 1972,
+    <a href="https://doi.org/10.1007/BF02764632">Amitsur used generic division algebras to construct non-crossed products</a>
+    in every degree $n$ divisible by $8$ or by $p^2$ for an odd prime $p$.</li>
+</ul>
+<p>But these constructions leave prime degrees untouched:
+beyond $2$ and $3$,
+all prime cases remained open,
+including degree $5$,
+despite partial progress by <a href="https://doi.org/10.2307/1999264">Rowen</a>
+and then <a href="https://doi.org/10.1006/jabr.1997.7148">Rowen&ndash;Saltman</a>.
+Our <a href="https://arxiv.org/abs/2612.05994">new paper</a> settles degree $5$ over arbitrary fields,
+using remarkably elementary methods.
+I can imagine myself understanding this proof back in Van Geel's 2011 class on central simple algebras:
+it only uses basic properties of division algebras (like the reduced norm and trace)
+and some tricks in linear algebra.
+
+<h3>A proof sketch</h3>
+<p>Let me sketch the proof,
+so that I can convince you that it is indeed entirely elementary.
+Albert's cyclicity criterion says that we need a noncentral $x\in D$ with $x^5\in F$.
+Its reduced characteristic polynomial is
+\begin{equation}
+\chi_x(T)=T^5-s_1(x)T^4+s_2(x)T^3-s_3(x)T^2+s_4(x)T-\operatorname{Nrd}_{D/F}(x).
+\end{equation}
+If we make those four middle coefficients zero,
+Cayley&ndash;Hamilton gives $x^5=\operatorname{Nrd}_{D/F}(x)\in F$,
+and we win.</p>
+
+<p><a href="https://doi.org/10.2307/1999264">Rowen</a> could already get $s_1=s_2=0$ in characteristic different from $2$,
+and <a href="https://doi.org/10.1006/jabr.1997.7148">Rowen&ndash;Saltman</a> obtained $s_1=s_4=0$ in every characteristic
+(and even $s_1=s_2=s_4=0$ if one assumes something special about the splitting field).
+But we need all four at once.</p>
+
+<p>We fix a separable maximal subfield $K\subset D$
+and a suitably normalized element $v\in D$
+(of which there are plenty inside of $D$):
+in a splitting representation with $K$ diagonal,
+its entries satisfy $v_{ii}=1$ and $v_{ij}v_{ji}=1$.
+We then want to consider
+\begin{equation}
+x=[av,b/a]=(avb-bva)a^{-1},
+\end{equation}
+for linearly independent $a,b\in K$.
+The question is how to choose these $a$ and $b$ appropriately.</p>
+
+<p>The trick
+(and this is where our searches were helped by LLMs)
+is to write
+\begin{equation}
+s_3(x)=-T_v(a,b,b^2/a),
+\end{equation}
+with $T_v$ the alternating trilinear form on $K$ given by
+\begin{equation}
+T_v(a,b,c)=\operatorname{Trd}_{D/F}\bigl([av,bv]cv\bigr).
+\end{equation}
+Some linear algebra then gives a plane in $\ker\operatorname{Tr}_{K/F}$
+whose bases make $s_1,s_2,s_3$ vanish.
+We can then adjust the basis $a,b$ to make $s_4$ vanish too.
+And we're done.</p>
+
+<h3>Degree 5, and beyond</h3>
+<p>There is also a curious connection between cyclicity in degree 5
+and the rationality of the center $\mathrm{Z}(5)$
+of the generic division algebra of degree 5.
+Namely, cyclicity shows that the essential dimension,
+as introduced by <a href="https://doi.org/10.1007/BF01679716">Reichstein</a>,
+is equal to $2$ for $\operatorname{PGL}_5$
+(if $\zeta_5+\zeta_5^{-1}\in F$, otherwise it's equal to $3$).
+The previous best upper bound was equal to $6$,
+because <a href="https://doi.org/10.1112/S0024610703004678">Lorenz&ndash;Reichstein&ndash;Rowen&ndash;Saltman</a>
+showed that
+\begin{equation}
+\mathrm{Z}(5)\cong F(\bigwedge^2 A_4)^{\mathfrak{S}_5}(t_1,\ldots,t_{20}),
+\end{equation}
+where $A_4$ is the root lattice and the $t_i$ are independent variables.
+<p>The important thing for cyclicity is that $\bigwedge^2 A_4$ has rank 6,
+giving us that upper bound.
+And this is also precisely the description of the center
+that we can use to <a href="/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/">show rationality</a>!
+But, with cyclicity, we can push this upper bound down all the way to 2 (resp. 3 if you don't have $\zeta_5+\zeta_5^{-1}$ in your base field).
+<p>We have (of course!) tried to push this proof for cyclicity to $p=7$ (and beyond).
+However, the condition that $s_4$ vanishes for $p=5$ can be seen as a linear condition,
+and linear conditions are pretty easy to satisfy
+when what you are secretly doing is looking for a rational point.
+For $p=7$, mimicking this construction already leads to a <em>quadratic</em> condition on the choice of plane,
+and finding a rational point is no longer automatic.
+Maybe this isn't the right approach for $p\geq 7$,
+or maybe more tricks are needed.
+
+<p>Oh, and did you notice the page count?
