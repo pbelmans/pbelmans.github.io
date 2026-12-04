@@ -6,8 +6,15 @@
     <description>Recent content in blog on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New paper: Division algebras of degree 5 are cyclic</title>
+      <link>https://pbelmans.ncag.info/blog/2026/12/04/new-paper-division-algebras-degree-5-cyclic/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://pbelmans.ncag.info/blog/2026/12/04/new-paper-division-algebras-degree-5-cyclic/</guid>
+      <description>&lt;p&gt;And we are back already,&#xA;with &lt;a href=&#34;https://arxiv.org/abs/2612.05994&#34;&gt;&lt;strong&gt;Division algebras of degree 5 are cyclic&lt;/strong&gt;&lt;/a&gt;,&#xA;joint with &lt;a href=&#34;https://cantate.be/&#34;&gt;Michel Van den Bergh&lt;/a&gt;.&#xA;This time,&#xA;it addresses an open problem I remember learning about as a first-year master&#39;s student in 2011,&#xA;in a class of Jan Van Geel&#xA;(who was also Michel&#39;s PhD supervisor in 1985;&#xA;that&#39;s the Antwerp noncommutative algebraic geometry diaspora for you).&#xA;Namely,&#xA;&lt;blockquote&gt;&#xA;  Are division algebras of prime degree necessarily cyclic?&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;This is a weird problem in my opinion.&#xA;It had a positive answer only for $p=2,3$,&#xA;and there are positive results over special fields.&#xA;And that&#39;s about it.&#xA;I remember thinking:&#xA;how can we have all this beautiful machinery&#xA;(the course was building towards the &lt;a href=&#34;https://en.wikipedia.org/wiki/Norm_residue_isomorphism_theorem&#34;&gt;Merkurjev&amp;ndash;Suslin theorem&lt;/a&gt;)&#xA;but not be able to prove this?&#xA;&lt;p&gt;Fast forward 15 years.&#xA;When I shared an early draft of &lt;a href=&#34;https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/&#34;&gt;my previous paper&lt;/a&gt;&#xA;with Michel,&#xA;he said something along the lines of&#xA;&#34;well, there is still the cyclicity problem, I recently tried looking for cyclicity witnesses in degree 5, to no avail&#34;.&#xA;&#xA;&lt;h3&gt;Cyclicity problem&lt;/h3&gt;&#xA;&#xA;&lt;p&gt;Let&#39;s recall the problem.&#xA;We take $D$ to be a central division algebra over a field $F$,&#xA;of degree $n$.&#xA;We call $D$ &lt;em&gt;cyclic&lt;/em&gt;&#xA;if it contains a maximal subfield $L$ such that $L/F$ is cyclic Galois,&#xA;necessarily of degree $n$.&#xA;More generally, allowing any Galois group gives a &lt;em&gt;crossed product&lt;/em&gt;.&#xA;For prime degree the two notions coincide,&#xA;and Albert&#39;s cyclicity problem asks whether every division algebra of prime degree is cyclic.&#xA;The &lt;a href=&#34;https://doi.org/10.1007/s00031-011-9119-8&#34;&gt;survey of Auel&amp;ndash;Brussel&amp;ndash;Garibaldi&amp;ndash;Vishne&lt;/a&gt;&#xA;lists this as its very first problem.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>New paper: The generic division algebra of degree 5 has rational center</title>
       <link>https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/</link>

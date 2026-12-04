@@ -5,9 +5,156 @@
     <description></description>
     <link>https://pbelmans.ncag.info/</link>
     <atom:link href="https://pbelmans.ncag.info/blog/feed/" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 02 Dec 2026 15:04:28 &#43;0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 15:04:28 &#43;0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 07:25:41 &#43;0000</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:25:41 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
+    
+    <item>
+      <title>New paper: Division algebras of degree 5 are cyclic</title>
+      <description>
+&lt;p&gt;And we are back already,
+with &lt;a href=&#34;https://arxiv.org/abs/2612.05994&#34;&gt;&lt;strong&gt;Division algebras of degree 5 are cyclic&lt;/strong&gt;&lt;/a&gt;,
+joint with &lt;a href=&#34;https://cantate.be/&#34;&gt;Michel Van den Bergh&lt;/a&gt;.
+This time,
+it addresses an open problem I remember learning about as a first-year master&#39;s student in 2011,
+in a class of Jan Van Geel
+(who was also Michel&#39;s PhD supervisor in 1985;
+that&#39;s the Antwerp noncommutative algebraic geometry diaspora for you).
+Namely,
+&lt;blockquote&gt;
+  Are division algebras of prime degree necessarily cyclic?
+&lt;/blockquote&gt;
+&lt;p&gt;This is a weird problem in my opinion.
+It had a positive answer only for $p=2,3$,
+and there are positive results over special fields.
+And that&#39;s about it.
+I remember thinking:
+how can we have all this beautiful machinery
+(the course was building towards the &lt;a href=&#34;https://en.wikipedia.org/wiki/Norm_residue_isomorphism_theorem&#34;&gt;Merkurjev&amp;ndash;Suslin theorem&lt;/a&gt;)
+but not be able to prove this?
+&lt;p&gt;Fast forward 15 years.
+When I shared an early draft of &lt;a href=&#34;https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/&#34;&gt;my previous paper&lt;/a&gt;
+with Michel,
+he said something along the lines of
+&#34;well, there is still the cyclicity problem, I recently tried looking for cyclicity witnesses in degree 5, to no avail&#34;.
+
+&lt;h3&gt;Cyclicity problem&lt;/h3&gt;
+
+&lt;p&gt;Let&#39;s recall the problem.
+We take $D$ to be a central division algebra over a field $F$,
+of degree $n$.
+We call $D$ &lt;em&gt;cyclic&lt;/em&gt;
+if it contains a maximal subfield $L$ such that $L/F$ is cyclic Galois,
+necessarily of degree $n$.
+More generally, allowing any Galois group gives a &lt;em&gt;crossed product&lt;/em&gt;.
+For prime degree the two notions coincide,
+and Albert&#39;s cyclicity problem asks whether every division algebra of prime degree is cyclic.
+The &lt;a href=&#34;https://doi.org/10.1007/s00031-011-9119-8&#34;&gt;survey of Auel&amp;ndash;Brussel&amp;ndash;Garibaldi&amp;ndash;Vishne&lt;/a&gt;
+lists this as its very first problem.&lt;/p&gt;
+
+&lt;p&gt;The first cases are classical:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;Degree $2$ means quaternion algebras.&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&#34;https://doi.org/10.1090/S0002-9947-1921-1501164-3&#34;&gt;Wedderburn proved cyclicity in degree $3$ in 1921&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;Already in degree $4$, there are noncyclic division algebras,
+    although &lt;a href=&#34;https://doi.org/10.2307/1989383&#34;&gt;Albert proved in 1929 that they are all crossed products&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;In a striking result from 1972,
+    &lt;a href=&#34;https://doi.org/10.1007/BF02764632&#34;&gt;Amitsur used generic division algebras to construct non-crossed products&lt;/a&gt;
+    in every degree $n$ divisible by $8$ or by $p^2$ for an odd prime $p$.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;But these constructions leave prime degrees untouched:
+beyond $2$ and $3$,
+all prime cases remained open,
+including degree $5$,
+despite partial progress by &lt;a href=&#34;https://doi.org/10.2307/1999264&#34;&gt;Rowen&lt;/a&gt;
+and then &lt;a href=&#34;https://doi.org/10.1006/jabr.1997.7148&#34;&gt;Rowen&amp;ndash;Saltman&lt;/a&gt;.
+Our &lt;a href=&#34;https://arxiv.org/abs/2612.05994&#34;&gt;new paper&lt;/a&gt; settles degree $5$ over arbitrary fields,
+using remarkably elementary methods.
+I can imagine myself understanding this proof back in Van Geel&#39;s 2011 class on central simple algebras:
+it only uses basic properties of division algebras (like the reduced norm and trace)
+and some tricks in linear algebra.
+
+&lt;h3&gt;A proof sketch&lt;/h3&gt;
+&lt;p&gt;Let me sketch the proof,
+so that I can convince you that it is indeed entirely elementary.
+Albert&#39;s cyclicity criterion says that we need a noncentral $x\in D$ with $x^5\in F$.
+Its reduced characteristic polynomial is
+\begin{equation}
+\chi_x(T)=T^5-s_1(x)T^4+s_2(x)T^3-s_3(x)T^2+s_4(x)T-\operatorname{Nrd}_{D/F}(x).
+\end{equation}
+If we make those four middle coefficients zero,
+Cayley&amp;ndash;Hamilton gives $x^5=\operatorname{Nrd}_{D/F}(x)\in F$,
+and we win.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.2307/1999264&#34;&gt;Rowen&lt;/a&gt; could already get $s_1=s_2=0$ in characteristic different from $2$,
+and &lt;a href=&#34;https://doi.org/10.1006/jabr.1997.7148&#34;&gt;Rowen&amp;ndash;Saltman&lt;/a&gt; obtained $s_1=s_4=0$ in every characteristic
+(and even $s_1=s_2=s_4=0$ if one assumes something special about the splitting field).
+But we need all four at once.&lt;/p&gt;
+
+&lt;p&gt;We fix a separable maximal subfield $K\subset D$
+and a suitably normalized element $v\in D$
+(of which there are plenty inside of $D$):
+in a splitting representation with $K$ diagonal,
+its entries satisfy $v_{ii}=1$ and $v_{ij}v_{ji}=1$.
+We then want to consider
+\begin{equation}
+x=[av,b/a]=(avb-bva)a^{-1},
+\end{equation}
+for linearly independent $a,b\in K$.
+The question is how to choose these $a$ and $b$ appropriately.&lt;/p&gt;
+
+&lt;p&gt;The trick
+(and this is where our searches were helped by LLMs)
+is to write
+\begin{equation}
+s_3(x)=-T_v(a,b,b^2/a),
+\end{equation}
+with $T_v$ the alternating trilinear form on $K$ given by
+\begin{equation}
+T_v(a,b,c)=\operatorname{Trd}_{D/F}\bigl([av,bv]cv\bigr).
+\end{equation}
+Some linear algebra then gives a plane in $\ker\operatorname{Tr}_{K/F}$
+whose bases make $s_1,s_2,s_3$ vanish.
+We can then adjust the basis $a,b$ to make $s_4$ vanish too.
+And we&#39;re done.&lt;/p&gt;
+
+&lt;h3&gt;Degree 5, and beyond&lt;/h3&gt;
+&lt;p&gt;There is also a curious connection between cyclicity in degree 5
+and the rationality of the center $\mathrm{Z}(5)$
+of the generic division algebra of degree 5.
+Namely, cyclicity shows that the essential dimension,
+as introduced by &lt;a href=&#34;https://doi.org/10.1007/BF01679716&#34;&gt;Reichstein&lt;/a&gt;,
+is equal to $2$ for $\operatorname{PGL}_5$
+(if $\zeta_5+\zeta_5^{-1}\in F$, otherwise it&#39;s equal to $3$).
+The previous best upper bound was equal to $6$,
+because &lt;a href=&#34;https://doi.org/10.1112/S0024610703004678&#34;&gt;Lorenz&amp;ndash;Reichstein&amp;ndash;Rowen&amp;ndash;Saltman&lt;/a&gt;
+showed that
+\begin{equation}
+\mathrm{Z}(5)\cong F(\bigwedge^2 A_4)^{\mathfrak{S}_5}(t_1,\ldots,t_{20}),
+\end{equation}
+where $A_4$ is the root lattice and the $t_i$ are independent variables.
+&lt;p&gt;The important thing for cyclicity is that $\bigwedge^2 A_4$ has rank 6,
+giving us that upper bound.
+And this is also precisely the description of the center
+that we can use to &lt;a href=&#34;https://pbelmans.ncag.info/blog/2026/12/02/new-paper-generic-division-algebra-degree-5/&#34;&gt;show rationality&lt;/a&gt;!
+But, with cyclicity, we can push this upper bound down all the way to 2 (resp. 3 if you don&#39;t have $\zeta_5+\zeta_5^{-1}$ in your base field).
+&lt;p&gt;We have (of course!) tried to push this proof for cyclicity to $p=7$ (and beyond).
+However, the condition that $s_4$ vanishes for $p=5$ can be seen as a linear condition,
+and linear conditions are pretty easy to satisfy
+when what you are secretly doing is looking for a rational point.
+For $p=7$, mimicking this construction already leads to a &lt;em&gt;quadratic&lt;/em&gt; condition on the choice of plane,
+and finding a rational point is no longer automatic.
+Maybe this isn&#39;t the right approach for $p\geq 7$,
+or maybe more tricks are needed.
+
+&lt;p&gt;Oh, and did you notice the page count?
+</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <link>https://pbelmans.ncag.info/blog/2026/12/04/new-paper-division-algebras-degree-5-cyclic/</link>
+      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/12/04/new-paper-division-algebras-degree-5-cyclic/</guid>
+      
+      <category>mathematics</category>
+    </item>
     
     <item>
       <title>New paper: The generic division algebra of degree 5 has rational center</title>
@@ -1027,204 +1174,6 @@ but feel free to convince me otherwise.
       <pubDate>Wed, 09 Sep 2026 00:00:00 &#43;0000</pubDate>
       <link>https://pbelmans.ncag.info/blog/2026/09/09/completely-rigid-fanos/</link>
       <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/09/09/completely-rigid-fanos/</guid>
-      <category>Fano varieties</category>
-      <category>mathematics</category>
-    </item>
-    
-    <item>
-      <title>Brauer groups of Fano 3-folds</title>
-      <description>
-&lt;p&gt;After returning from holidays earlier this summer,
-I organized all the stuff on my desk a bit,
-and I ran into various half-finished computations and notes.
-Whilst some might eventually become (short) papers,
-most of them will (at least initially) just be fun blog posts.
-&lt;p&gt;The first topic I want to tackle is
-the Brauer group of Fano 3-folds.
-In the wonderful paper
-&lt;a href=&#34;https://doi.org/10.1515/crelle-2024-0020&#34;&gt;Fano varieties with torsion in the third cohomology group&lt;/a&gt;
-by John Christian Ottem and Jørgen Vold Rennemo,
-they construct even-dimensional Fano varieties (from dimension 4 onwards)
-for which $\mathrm{H}^3(X,\mathbb{Z})\cong\mathbb{Z}/2\mathbb{Z}$.
-For a Fano variety,
-the torsion subgroup of $\mathrm{H}^3(X,\mathbb{Z})$ is its cohomological Brauer group.
-&lt;p&gt;For a del Pezzo surface there is nothing to be said about (torsion in) $\mathrm{H}^3(X,\mathbb{Z})$:
-we have that $\mathrm{H}^3(X,\mathbb{Z})=0$.
-But a priori there could be something interesting happening in dimension 3,
-as $\mathrm{H}^3(X,\mathbb{Z})$ can certainly be non-zero.
-The introduction of the Ottem&amp;ndash;Rennemo paper states the following:
-&lt;blockquote&gt;
-  &lt;p&gt;In dimension 3, there are 105 deformation classes of Fano varieties,
-  and direct inspection shows that, in each class, the group $\mathrm{H}^3(X,\mathbb{Z})$ is torsion-free.
-&lt;/blockquote&gt;
-&lt;p&gt;When asked about the case of Fano 3-folds during a talk,
-one of the authors suggested that they had not written down the details of the direct inspection,
-and certainly the paper does not contain these details.
-So let&#39;s just do it here!
-After all,
-to paraphrase &lt;a href=&#34;https://en.wikipedia.org/wiki/Sir_Mix-a-Lot&#34;&gt;Sir Mix-a-Lot&lt;/a&gt;:
-I like Fano 3-folds and I cannot lie.
-
-&lt;h3&gt;A first reduction&lt;/h3&gt;
-&lt;p&gt;We will do a case-by-case analysis to show that $\mathrm{H}^3(X,\mathbb{Z})$ is torsion-free.
-Kodaira vanishing and the exponential sequence give
-\[
-  \operatorname{Br}(X)
-  \cong \mathrm{H}^3(X,\mathbb{Z})_{\mathrm{tors}}.
-\]
-On the other hand,
-the universal coefficient theorem gives
-\[
-  \mathrm{H}^3(X,\mathbb{Z})_{\mathrm{tors}}
-  \cong
-  \operatorname{Hom}\left(
-    \mathrm{H}_2(X,\mathbb{Z})_{\mathrm{tors}},
-    \mathbb{Q}/\mathbb{Z}
-  \right).
-\]
-In particular,
-$\operatorname{Br}(X)=0$ if and only if $\mathrm{H}_2(X,\mathbb{Z})$ is torsion-free.
-I guess it is a matter of taste and preference which of these groups is the most familiar to you.
-We will freely use these different perspectives.
-&lt;p&gt;We will also use that this torsion is constant in a smooth proper family.
-Indeed,
-by Ehresmann&#39;s theorem such a family is locally trivial in the differentiable category,
-so its integral cohomology groups, including their torsion subgroups, form a local system.
-It therefore suffices to check one convenient representative of each deformation family.
-&lt;p&gt;Our first goal is to significantly reduce the number of families to consider,
-using the following facts:
-&lt;ul&gt;
-  &lt;li&gt;the Brauer group of $\mathbb{P}^3$ is trivial;&lt;/li&gt;
-  &lt;li&gt;the Brauer group is a stable birational invariant of smooth projective varieties.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The birational links in the Iskovskikh&amp;ndash;Mori&amp;ndash;Mukai classification first reduce the problem
-from 105 deformation families to the 30 primitive ones.
-Of these primitive families, 17 are rational.
-Using the descriptions and rationality results collected in
-&lt;a href=&#34;https://fanography.info&#34;&gt;Fanography&lt;/a&gt;,
-we are thus left with the following 13 families:
-&lt;table style=&#34;width: auto; margin: 0 auto; border-collapse: collapse;&#34;&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th scope=&#34;col&#34; style=&#34;white-space: nowrap; padding-right: 2rem; border-bottom: 1px solid currentColor;&#34;&gt;ID&lt;/th&gt;
-      &lt;th scope=&#34;col&#34; style=&#34;border-bottom: 1px solid currentColor;&#34;&gt;description&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-1&#34;&gt;1&amp;ndash;1&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a double cover of $\mathbb{P}^3$ branched along a smooth sextic surface&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-2&#34;&gt;1&amp;ndash;2&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a quartic hypersurface $X_4\subset\mathbb{P}^4$&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-3&#34;&gt;1&amp;ndash;3&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a complete intersection $X_{2,3}\subset\mathbb{P}^5$ of a quadric and a cubic&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-4&#34;&gt;1&amp;ndash;4&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a complete intersection $X_{2,2,2}\subset\mathbb{P}^6$ of three quadrics&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-5&#34;&gt;1&amp;ndash;5&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a Gushel&amp;ndash;Mukai 3-fold: a section of $\operatorname{Gr}(2,5)$ by a codimension-2 linear subspace and a quadric&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-7&#34;&gt;1&amp;ndash;7&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a codimension-5 linear section of $\operatorname{Gr}(2,6)$ in its Plücker embedding&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-11&#34;&gt;1&amp;ndash;11&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;the double Veronese cone $V_1=X_6\subset\mathbb{P}(1,1,1,2,3)$&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-12&#34;&gt;1&amp;ndash;12&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;the quartic double solid: a double cover of $\mathbb{P}^3$ branched along a smooth quartic surface&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/1-13&#34;&gt;1&amp;ndash;13&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a cubic hypersurface $V_3\subset\mathbb{P}^4$&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/2-2&#34;&gt;2&amp;ndash;2&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a double cover of $\mathbb{P}^1\times\mathbb{P}^2$ branched along a smooth divisor of bidegree $(2,4)$&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/2-6&#34;&gt;2&amp;ndash;6&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a Verra 3-fold: a double cover of the $(1,1)$-divisor $W_6\subset\mathbb{P}^2\times\mathbb{P}^2$, branched along a smooth anticanonical divisor&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/2-8&#34;&gt;2&amp;ndash;8&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a double cover of $V_7=\operatorname{Bl}_p\mathbb{P}^3$, branched along a smooth anticanonical divisor meeting the exceptional divisor smoothly&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td style=&#34;white-space: nowrap; padding-right: 2rem;&#34;&gt;&lt;a href=&#34;https://fanography.info/3-1&#34;&gt;3&amp;ndash;1&lt;/a&gt;&lt;/td&gt;
-      &lt;td&gt;a double cover of $(\mathbb{P}^1)^3$ branched along a smooth divisor of tridegree $(2,2,2)$&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;Awesome! Only 13 cases to consider.
-
-&lt;h3&gt;Tools for the remaining cases&lt;/h3&gt;
-&lt;p&gt;Let&#39;s tackle those remaining cases. Our first tool is the following.
-&lt;p&gt;&lt;strong&gt;Lefschetz in degree 2 for complete intersections.&lt;/strong&gt;
-&lt;em&gt;Let $M$ be a smooth projective variety,
-and let $X\subset M$ be obtained by successively taking smooth ample divisors,
-with $\dim X\geq 3$.
-Then $\mathrm{H}_2(X,\mathbb{Z})\cong\mathrm{H}_2(M,\mathbb{Z})$.&lt;/em&gt;
-&lt;p&gt;This is the integral Lefschetz hyperplane theorem applied successively;
-see, for instance,
-Theorem 3.1.17 in &lt;a href=&#34;https://doi.org/10.1007/978-3-642-18808-4&#34;&gt;&lt;em&gt;Positivity in Algebraic Geometry I&lt;/em&gt;&lt;/a&gt;.
-&lt;p&gt;Looking at our table,
-we see that quite a few of the interesting cases admit such a description,
-where $M$ is a partial flag variety.
-Such varieties have a Schubert cell decomposition and therefore torsion-free integral homology in every degree.
-In particular, this applies to 1&amp;ndash;2, 1&amp;ndash;3, 1&amp;ndash;4, 1&amp;ndash;5, 1&amp;ndash;7, and 1&amp;ndash;13.
-
-&lt;p&gt;There are now 7 families of Fano 3-folds we still have to deal with.
-A significant portion of them can be dealt with using the following variation of Lefschetz.
-&lt;p&gt;&lt;strong&gt;Lefschetz in degree 2 for cyclic covers.&lt;/strong&gt;
-&lt;em&gt;Let $X\to Y$ be a cyclic cover of smooth projective varieties of dimension at least 3,
-branched along a smooth ample divisor.
- Then $\mathrm{H}_2(X,\mathbb{Z})\cong\mathrm{H}_2(Y,\mathbb{Z})$.&lt;/em&gt;
-&lt;p&gt;This variation of the Lefschetz theorem for complete intersections
-is Proposition 1.11 in &lt;a href=&#34;https://doi.org/10.4153/CJM-1989-021-3&#34;&gt;&lt;em&gt;Topological properties of cyclic coverings branched along an ample divisor&lt;/em&gt;&lt;/a&gt;.
-&lt;p&gt;Again looking at our table,
-we see that quite a few of the remaining cases admit such a description.
-Namely, this tool applies to 1&amp;ndash;1, 1&amp;ndash;12, 2&amp;ndash;2, 2&amp;ndash;6, 2&amp;ndash;8, and 3&amp;ndash;1.
-We are left only with 1&amp;ndash;11.
-
-&lt;p&gt;To deal with this remaining case,
-we want to have a version of Lefschetz that works for weighted complete intersections.
-Luckily, there is one!
-&lt;p&gt;&lt;strong&gt;Lefschetz in degree 2 for weighted complete intersections.&lt;/strong&gt;
-&lt;em&gt;Let $X\subset\mathbb{P}(a_0,\ldots,a_N)$ be a strongly smooth weighted complete intersection of dimension at least 3.
-Then
-\[
-  \mathrm{H}_2(X,\mathbb{Z})\cong\mathbb{Z}.
-\]
-&lt;/em&gt;
-Here strongly smooth means that
-$X$ is quasismooth and 
-the greatest common divisor of the weights corresponding to the nonzero coordinates of a point is independent of the point.
-&lt;p&gt;This variation of the Lefschetz theorem for complete intersections
-is Proposition 6(i)&amp;ndash;(ii) in
-&lt;a href=&#34;https://doi.org/10.1016/0040-9383(85)90009-6&#34;&gt;&lt;em&gt;Monodromy and Betti numbers of weighted complete intersections&lt;/em&gt;&lt;/a&gt;.
-&lt;p&gt;This applies to 1&amp;ndash;11:
-if one of the weight-one coordinates is non-zero,
-the relevant greatest common divisor is 1;
-if they all vanish,
-the weight-two and weight-three coordinates are both non-zero and their weights are coprime.
-
-&lt;h3&gt;Conclusion&lt;/h3&gt;
-&lt;p&gt;We have thus proved that the Brauer group of a Fano threefold vanishes!
-It was indeed a direct inspection, but one must know which tools to use for the inspection.
-</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 &#43;0000</pubDate>
-      <link>https://pbelmans.ncag.info/blog/2026/09/02/brauer-fano-threefolds/</link>
-      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/09/02/brauer-fano-threefolds/</guid>
       <category>Fano varieties</category>
       <category>mathematics</category>
     </item>
