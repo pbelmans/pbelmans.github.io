@@ -7,6 +7,7 @@ accepted:
 
   - title: Failure of Bott vanishing for (co)adjoint partial flag varieties
     arxiv: "2506.09811"
+    doi: 10.4310/MRL.261206235609
     journal: accepted for publication in Mathematical Research Letters
     comment: 'see also the related repository <a href="https://github.com/pbelmans/bott-non-vanishing"><span style="font-family: monospace">bott-non-vanishing</span></a>'
 
