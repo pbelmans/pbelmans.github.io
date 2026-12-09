@@ -6,8 +6,15 @@
     <description>Recent content in Moduli Spaces on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 15 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/tags/moduli-spaces/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>New paper: Can one hear the shape of a lattice random walk?</title>
+      <link>https://pbelmans.ncag.info/blog/2026/12/09/new-paper-lattice-random-walk/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://pbelmans.ncag.info/blog/2026/12/09/new-paper-lattice-random-walk/</guid>
+      <description>&lt;p&gt;This new paper post is two months overdue, my apologies...&#xA;&lt;p&gt;&lt;a href=&#34;https://arxiv.org/abs/2610.08348&#34;&gt;&lt;strong&gt;Can one hear the shape of a lattice random walk?&lt;/strong&gt;&lt;/a&gt;&#xA;is joint work with Sergey Galkin and Swarnava Mukhopadhyay.&#xA;It is probably the last installment in our graph potentials series,&#xA;following the papers on:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;  &lt;li&gt;&lt;a href=&#34;https://doi.org/10.1112/plms.70156&#34;&gt;topological quantum field theories&lt;/a&gt;&#xA;    (&lt;a href=&#34;https://pbelmans.ncag.info/blog/2022/05/17/newish-paper-2/&#34;&gt;blog post&lt;/a&gt;)&lt;/li&gt;&#xA;  &lt;li&gt;&lt;a href=&#34;https://doi.org/10.1017/fms.2023.14&#34;&gt;decompositions of moduli spaces&lt;/a&gt;&#xA;    (&lt;a href=&#34;https://pbelmans.ncag.info/blog/2022/05/11/newish-paper/&#34;&gt;blog post&lt;/a&gt;)&lt;/li&gt;&#xA;  &lt;li&gt;&lt;a href=&#34;https://arxiv.org/abs/2206.11584&#34;&gt;symplectic geometry&lt;/a&gt;&#xA;    (&lt;a href=&#34;https://pbelmans.ncag.info/blog/2022/07/23/newish-paper-3/&#34;&gt;blog post&lt;/a&gt;)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&#xA;&lt;p&gt;This paper has been in progress for six years or so, with some very long stalls.&#xA;Much of the difficulty was finding the right presentation for results spanning combinatorics,&#xA;algebraic geometry, symplectic geometry, and probability.&#xA;Indeed, its primary arXiv category is &lt;code&gt;math.PR&lt;/code&gt;!&lt;/p&gt;</description>
+    </item>
     <item>
       <title>New paper: Fano 4-fold quiver moduli from subspace quivers</title>
       <link>https://pbelmans.ncag.info/blog/2026/07/15/new-paper-subspace-quiver-moduli/</link>
