@@ -5,12 +5,6 @@ accepted:
     journal: accepted for publication in Proceedings of Nottingham Algebraic Geometry Seminar
     arxiv: "2202.08601"
 
-  - title: Failure of Bott vanishing for (co)adjoint partial flag varieties
-    arxiv: "2506.09811"
-    doi: 10.4310/MRL.261206235609
-    journal: accepted for publication in Mathematical Research Letters
-    comment: 'see also the related repository <a href="https://github.com/pbelmans/bott-non-vanishing"><span style="font-family: monospace">bott-non-vanishing</span></a>'
-
 
 published:
   - title: Embeddings of algebras in derived categories of surfaces
@@ -308,6 +302,13 @@ published:
     journal: Indagationes Mathematicae
     information: volume 37 (2026), issue 4, pages 1450&ndash;1475
     doi: 10.1016/j.indag.2025.10.004
+
+  - title: Failure of Bott vanishing for (co)adjoint partial flag varieties
+    arxiv: "2506.09811"
+    doi: 10.4310/MRL.261206235609
+    journal: Mathematical Research Letters
+    information: volume 33 (2026), issue 3, pages 865&ndash;879
+    comment: 'see also the related repository <a href="https://github.com/pbelmans/bott-non-vanishing"><span style="font-family: monospace">bott-non-vanishing</span></a>'
 
   - title: The QuiverTools package for SageMath and Julia
     arxiv: "2506.19432"
