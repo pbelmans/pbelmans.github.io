@@ -5,9 +5,107 @@
     <description></description>
     <link>https://pbelmans.ncag.info/</link>
     <atom:link href="https://pbelmans.ncag.info/blog/feed/" rel="self" type="application/rss+xml" />
-    <pubDate>Fri, 18 Dec 2026 12:30:38 &#43;0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 12:30:38 &#43;0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 11:09:19 &#43;0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:09:19 &#43;0000</lastBuildDate>
     <generator>Hugo</generator>
+    
+    <item>
+      <title>Curves, quivers, and unbounded Orlov spectra</title>
+      <description>
+&lt;p&gt;I like quivers, I like curves,
+and I like the quiver-curve dictionary.
+Whenever I see a result for quivers or curves,
+I try to see if I can translate it to the other;
+either the statement,
+or also the proof.
+In this blogpost,
+I address what this urge leads us to
+in the case of 2 preprints,
+one not so recent,
+and one from today.
+
+&lt;h3&gt;Generators vs. classical generators&lt;/h3&gt;
+&lt;p&gt;In &lt;a href=&#34;https://arxiv.org/abs/2510.25558&#34;&gt;Generators vs. classical generators in derived categories of curves&lt;/a&gt;,
+Dmitrii Pirozhkov explains a construction due to de Jong:
+an object in the derived category of a curve which is a generator,
+but not a classical generator.&lt;/p&gt;
+
+&lt;p&gt;The distinction is easy to miss.
+A generator detects every nonzero object by taking Hom&#39;s,
+allowing shifts.
+A classical generator lets you actually construct every object
+using shifts, cones, finite direct sums, and direct summands.
+The first condition sounds quite strong,
+but it does not imply the second.
+For the Kronecker quiver with at least three arrows,
+one can already see this using two representations
+of dimension vectors $(1,1)$ and $(1,2)$.&lt;/p&gt;
+
+&lt;p&gt;The quiver version was written up already in August,
+but then the note lay dormant,
+as I wasn&#39;t sure what to do with it,
+until I got nerd-sniped into translating another curve argument.
+
+&lt;h3&gt;Unboundedness of Orlov spectra&lt;/h3&gt;
+Namely,
+consider today&#39;s preprint &lt;a href=&#34;https://arxiv.org/abs/2612.30457&#34;&gt;On the unboundedness of Orlov spectra&lt;/a&gt;
+by Shihao Ma, Yuqi Tu, and Song Yang.
+With a little help from LLMs,
+I quickly worked out this second translation today.&lt;/p&gt;
+
+&lt;p&gt;An &lt;em&gt;Orlov spectrum&lt;/em&gt; records the generation times of strong generators:
+how many successive cones are needed to construct the entire category
+from a given object?
+Ma, Tu, and Yang prove that these times are unbounded
+for smooth projective curves of genus at least two.
+The quiver translation gives unbounded Orlov spectra
+for every wild acyclic quiver.
+Even though the path algebra itself generates very quickly,
+other strong generators can take &lt;strong&gt;arbitrarily long&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;Ma, Tu, and Yang already state the result for the 3-Kronecker quiver
+in Remark 5.3;
+we give an alternative proof which makes these parallels to curves explicit.
+As they point out,
+this also gives a counterexample to
+&lt;a href=&#34;https://arxiv.org/abs/1012.0864&#34;&gt;Conjecture 5.22 of Ballard–Favero–Katzarkov&lt;/a&gt;.
+The category has a full exceptional pair,
+so each of its two pieces has Orlov spectrum $\{0\}$,
+whilst the whole category has unbounded Orlov spectrum.&lt;/p&gt;
+
+
+&lt;h3&gt;Dictionary&lt;/h3&gt;
+&lt;p&gt;This is the sort of thing I like about the quiver–curve dictionary.
+It goes well beyond the observation that both categories are hereditary.
+Line bundles become bricks,
+and collections of line bundles with no maps between them
+become semibricks.
+Riemann&amp;ndash;Roch becomes the Euler form of the quiver.
+In the new construction,
+the inclusion $\mathcal{O}_C\hookrightarrow\mathcal{O}_C(p)$
+becomes an inclusion of representations whose quotient is a vertex simple.
+That simple plays the role of the skyscraper sheaf at $p$.
+The filtrations, extensions, and obstructions to generating too quickly
+then have very concrete counterparts on the quiver side.
+And at the end of the translation,
+you can write down little matrices and check what happens!&lt;/p&gt;
+
+&lt;p&gt;It was also a fun exercise to get to know the different terminology used in representation theory,
+and to recognise familiar constructions under names like semibricks and wide subcategories.&lt;/p&gt;
+
+&lt;p&gt;I&#39;ve put the two translations together in
+&lt;a href=&#34;https://pbelmans.ncag.info/notes/quiver-pirozhkov.pdf&#34;&gt;Generators vs. classical generators and unbounded Orlov spectra of quivers&lt;/a&gt;.
+Perhaps having the dictionary and the explicit examples written out
+will be useful to someone else too.
+For now I have no plans to submit it for publication anywhere,
+but feel free to convince me otherwise.&lt;/p&gt;
+</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 &#43;0000</pubDate>
+      <link>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</link>
+      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</guid>
+      <category>quivers</category><category>derived categories</category>
+      <category>mathematics</category>
+    </item>
     
     <item>
       <title>New paper: Can one hear the shape of a lattice random walk?</title>
@@ -1537,31 +1635,6 @@ so I&#39;m leaving you (and myself) with the following questions:
       <link>https://pbelmans.ncag.info/blog/2026/09/25/completely-rigid-fanos/</link>
       <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/09/25/completely-rigid-fanos/</guid>
       <category>Fano varieties</category>
-      <category>mathematics</category>
-    </item>
-    
-    <item>
-      <title>Rationality of hypersurfaces: a new website</title>
-      <description>&lt;p&gt;After seeing &lt;a href=&#34;https://arxiv.org/abs/2609.10231&#34;&gt;John Christian Ottem, &lt;em&gt;Stable irrationality of quartic sixfolds&lt;/em&gt;&lt;/a&gt;
-on the arXiv yesterday,
-I was reminded of my plans a little while ago
-to make a website like &lt;a href=&#34;mgnbar.info&#34;&gt;mgnbar.info&lt;/a&gt;
-surveying the state of the art on a precise question.
-Inspiration for this I found in&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.impan.pl/~pragacz/russo.pdf#page=4&#34;&gt;Francesco Russo, &lt;em&gt;Rationality of cubic fourfolds via Trisecant Flops&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://doi.org/10.4171/EMSS/83&#34;&gt;Olivier Debarre, &lt;em&gt;On rationality problems&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Without further ado, see &lt;a href=&#34;https://rationality.fanography.info&#34;&gt;rationality.fanography.info&lt;/a&gt;.
-It is just a single page,
-with features very much like &lt;a href=&#34;mgnbar.info&#34;&gt;mgnbar.info&lt;/a&gt;.
-I&amp;rsquo;m not sure I like the methods overview,
-maybe I will get rid of it at some point.&lt;/p&gt;
-</description>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 &#43;0000</pubDate>
-      <link>https://pbelmans.ncag.info/blog/2026/09/11/rationality-hypersurfaces/</link>
-      <guid isPermaLink="true">https://pbelmans.ncag.info/blog/2026/09/11/rationality-hypersurfaces/</guid>
-      <category>algebraic geometry</category>
       <category>mathematics</category>
     </item>
     

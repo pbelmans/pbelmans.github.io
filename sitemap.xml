@@ -3,16 +3,28 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pbelmans.ncag.info/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/categories/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/derived-categories/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/categories/mathematics/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/quivers/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/</loc>
+    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/tags/mirror-symmetry/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
@@ -24,9 +36,6 @@
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/tags/probability/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/tags/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/12/04/new-paper-division-algebras-degree-5-cyclic/</loc>
@@ -84,9 +93,6 @@
     <lastmod>2026-07-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/07/15/new-paper-subspace-quiver-moduli/</loc>
-    <lastmod>2026-07-15T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/tags/quivers/</loc>
     <lastmod>2026-07-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/07/13/cubic-4-folds/</loc>
@@ -153,9 +159,6 @@
     <lastmod>2026-02-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/tags/academic-jobs/</loc>
-    <lastmod>2026-02-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/tags/derived-categories/</loc>
     <lastmod>2026-02-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/tags/Hilbert-schemes/</loc>

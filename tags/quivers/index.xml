@@ -6,8 +6,15 @@
     <description>Recent content in Quivers on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 15 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/tags/quivers/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Curves, quivers, and unbounded Orlov spectra</title>
+      <link>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</guid>
+      <description>&lt;p&gt;I like quivers, I like curves,&#xA;and I like the quiver-curve dictionary.&#xA;Whenever I see a result for quivers or curves,&#xA;I try to see if I can translate it to the other;&#xA;either the statement,&#xA;or also the proof.&#xA;In this blogpost,&#xA;I address what this urge leads us to&#xA;in the case of 2 preprints,&#xA;one not so recent,&#xA;and one from today.&#xA;&#xA;&lt;h3&gt;Generators vs. classical generators&lt;/h3&gt;&#xA;&lt;p&gt;In &lt;a href=&#34;https://arxiv.org/abs/2510.25558&#34;&gt;Generators vs. classical generators in derived categories of curves&lt;/a&gt;,&#xA;Dmitrii Pirozhkov explains a construction due to de Jong:&#xA;an object in the derived category of a curve which is a generator,&#xA;but not a classical generator.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>New paper: Fano 4-fold quiver moduli from subspace quivers</title>
       <link>https://pbelmans.ncag.info/blog/2026/07/15/new-paper-subspace-quiver-moduli/</link>
