@@ -16,6 +16,7 @@ bare_content: true
 {{ $appendices := len $papers.appendices }}
 {{ $ai := len $papers.ai }}
 {{ $other := len $papers.other }}
+{{ $broad := len $papers.broad }}
 {{ $beforePreprints := add $published $accepted }}
 {{ $beforeNeedingrevision := add $beforePreprints $preprints }}
 {{ $beforeInprogress := add $beforeNeedingrevision $needingrevision }}
@@ -23,6 +24,7 @@ bare_content: true
 {{ $beforeAI := add $beforeAppendices $appendices }}
 {{ $beforeOther := add $beforeAI $ai }}
 {{ $beforeBroad := add $beforeOther $other }}
+{{ $beforeNotForPublication := add $beforeBroad $broad }}
 
 <article class="post">
   {{ with .Page.Title }}
@@ -107,16 +109,16 @@ bare_content: true
     {{ end }}
     </ol>
 
+    <h3>Not intended for publication</h3>
+    <ol class="publications" style="counter-reset: publications {{ $beforeNotForPublication }}">
+    {{ range index $papers "not-for-publication" }}
+      {{ partial "publication.html" (dict "page" $ "paper" .) }}
+    {{ end }}
+    </ol>
+
     <h3>Lecture notes</h3>
     <ul class="publications">
     {{ range index $papers "lecture-notes" }}
-      {{ partial "publication.html" (dict "page" $ "paper" .) }}
-    {{ end }}
-    </ul>
-
-    <h3>Not intended for publication</h3>
-    <ul class="publications">
-    {{ range index $papers "not-for-publication" }}
       {{ partial "publication.html" (dict "page" $ "paper" .) }}
     {{ end }}
     </ul>

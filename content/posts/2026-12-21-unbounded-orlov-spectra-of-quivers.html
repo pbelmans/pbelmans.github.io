@@ -1,0 +1,99 @@
+---
+title: "Curves, quivers, and unbounded Orlov spectra"
+date: 2026-12-21
+mathjax: true
+slug: unbounded-orlov-spectra-of-quivers
+tags:
+- quivers
+- derived categories
+categories:
+- mathematics
+---
+
+<p>I like quivers, I like curves,
+and I like the quiver-curve dictionary.
+Whenever I see a result for quivers or curves,
+I try to see if I can translate it to the other;
+either the statement,
+or also the proof.
+In this blogpost,
+I address what this urge leads us to
+in the case of 2 preprints,
+one not so recent,
+and one from today.
+
+<h3>Generators vs. classical generators</h3>
+<p>In <a href="https://arxiv.org/abs/2510.25558">Generators vs. classical generators in derived categories of curves</a>,
+Dmitrii Pirozhkov explains a construction due to de Jong:
+an object in the derived category of a curve which is a generator,
+but not a classical generator.</p>
+
+<p>The distinction is easy to miss.
+A generator detects every nonzero object by taking Hom's,
+allowing shifts.
+A classical generator lets you actually construct every object
+using shifts, cones, finite direct sums, and direct summands.
+The first condition sounds quite strong,
+but it does not imply the second.
+For the Kronecker quiver with at least three arrows,
+one can already see this using two representations
+of dimension vectors $(1,1)$ and $(1,2)$.</p>
+
+<p>The quiver version was written up already in August,
+but then the note lay dormant,
+as I wasn't sure what to do with it,
+until I got nerd-sniped into translating another curve argument.
+
+<h3>Unboundedness of Orlov spectra</h3>
+Namely,
+consider today's preprint <a href="https://arxiv.org/abs/2612.30457">On the unboundedness of Orlov spectra</a>
+by Shihao Ma, Yuqi Tu, and Song Yang.
+With a little help from LLMs,
+I quickly worked out this second translation today.</p>
+
+<p>An <em>Orlov spectrum</em> records the generation times of strong generators:
+how many successive cones are needed to construct the entire category
+from a given object?
+Ma, Tu, and Yang prove that these times are unbounded
+for smooth projective curves of genus at least two.
+The quiver translation gives unbounded Orlov spectra
+for every wild acyclic quiver.
+Even though the path algebra itself generates very quickly,
+other strong generators can take <strong>arbitrarily long</strong>.</p>
+
+<p>Ma, Tu, and Yang already state the result for the 3-Kronecker quiver
+in Remark 5.3;
+we give an alternative proof which makes these parallels to curves explicit.
+As they point out,
+this also gives a counterexample to
+<a href="https://arxiv.org/abs/1012.0864">Conjecture 5.22 of Ballard–Favero–Katzarkov</a>.
+The category has a full exceptional pair,
+so each of its two pieces has Orlov spectrum $\{0\}$,
+whilst the whole category has unbounded Orlov spectrum.</p>
+
+
+<h3>Dictionary</h3>
+<p>This is the sort of thing I like about the quiver–curve dictionary.
+It goes well beyond the observation that both categories are hereditary.
+Line bundles become bricks,
+and collections of line bundles with no maps between them
+become semibricks.
+Riemann&ndash;Roch becomes the Euler form of the quiver.
+In the new construction,
+the inclusion $\mathcal{O}_C\hookrightarrow\mathcal{O}_C(p)$
+becomes an inclusion of representations whose quotient is a vertex simple.
+That simple plays the role of the skyscraper sheaf at $p$.
+The filtrations, extensions, and obstructions to generating too quickly
+then have very concrete counterparts on the quiver side.
+And at the end of the translation,
+you can write down little matrices and check what happens!</p>
+
+<p>It was also a fun exercise to get to know the different terminology used in representation theory,
+and to recognise familiar constructions under names like semibricks and wide subcategories.</p>
+
+<p>I've put the two translations together in
+<a href="/notes/quiver-pirozhkov.pdf">Generators vs. classical generators and unbounded Orlov spectra of quivers</a>.
+Perhaps having the dictionary and the explicit examples written out
+will be useful to someone else too.
+For now I have no plans to submit it for publication anywhere,
+but feel free to convince me otherwise.</p>

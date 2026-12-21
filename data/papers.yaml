@@ -535,6 +535,11 @@ not-for-publication:
     pdf: /notes/noncommutatively-rigid-fano-fivefold.pdf
 
 
+  - title: Generators vs. classical generators and unbounded Orlov spectra of quivers
+    comment: 'short note on two applications of the quiver&ndash;curve dictionary; see also the <a href="/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/">blogpost</a>'
+    pdf: /notes/quiver-pirozhkov.pdf
+
+
 not-math:
   - title: The fugue and the guitar
     comment: final project for my composition course (in Dutch)
