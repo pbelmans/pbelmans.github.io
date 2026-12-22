@@ -1,0 +1,83 @@
+---
+title: "An even more geometric construction for the 3-spherical object of index 2"
+date: 2026-12-22T09:53:00+01:00
+slug: an-even-more-geometric-construction-for-the-3-spherical-object-of-index-2
+mathjax: true
+tags:
+- derived categories
+- algebraic geometry
+- vector bundles
+- Hodge diamond cutter
+categories:
+- mathematics
+---
+
+<p>If all we want is the&nbsp;$3$-spherical object of index&nbsp;$2$ from
+<a href="/blog/2026/12/22/a-more-geometric-nongeometric-smooth-and-proper-category/">my previous blogpost</a>,
+we can save ourselves 11 blowups!
+Because what is the <em>easiest</em> example of a&nbsp;$3$-spherical object?
+The structure sheaf on a Calabi&ndash;Yau variety!
+This one doesn't work, because it's index&nbsp;$1$.
+But if we could find a rank-$2$ bundle with the same properties as a line bundle, we win.
+And that's exactly what we can do in fact.</p>
+
+<p>Take <a href="https://arxiv.org/abs/alg-geom/9502003">Beauville's Calabi&ndash;Yau threefold</a>&nbsp;$X=Y/Q_8$,
+where the quaternion group&nbsp;$Q_8$ acts freely on a smooth complete intersection&nbsp;$Y$ of four quadrics in&nbsp;$\mathbb{P}^7$.
+With the <a href="https://cutter.ncag.info/#diamond.complete_intersection">Hodge diamond cutter</a>,
+<code>complete_intersection([2, 2, 2, 2], 3)</code>
+gives&nbsp;$(h^{1,1},h^{2,1})=(1,65)$ for&nbsp;$Y$.
+The hyperplane class is&nbsp;$Q_8$-invariant, whilst the topological Euler characteristic gets divided by&nbsp;$8$,
+from&nbsp;$-128$ to&nbsp;$-16$.
+So the only entries in the Hodge diamond that change are&nbsp;$h^{2,1}$ and&nbsp;$h^{1,2}$,
+which drop from&nbsp;$65$ to&nbsp;$9$.
+<span style="display: flex; flex-wrap: wrap; justify-content: center; column-gap: 4em">
+  <span>
+    \begin{equation}
+      \begin{gathered}
+        Y\\[0.5em]
+        \begin{matrix}
+            &amp;   &amp;   &amp; 1 \\
+            &amp;   &amp; 0 &amp;   &amp; 0 \\
+            &amp; 0 &amp;   &amp; 1 &amp;   &amp; 0 \\
+          1 &amp;   &amp; 65 &amp;   &amp; 65 &amp;   &amp; 1 \\
+            &amp; 0 &amp;   &amp; 1 &amp;   &amp; 0 \\
+            &amp;   &amp; 0 &amp;   &amp; 0 \\
+            &amp;   &amp;   &amp; 1
+        \end{matrix}
+      \end{gathered}
+    \end{equation}
+  </span>
+  <span>
+    \begin{equation}
+      \begin{gathered}
+        X=Y/Q_8\\[0.5em]
+        \begin{matrix}
+            &amp;   &amp;   &amp; 1 \\
+            &amp;   &amp; 0 &amp;   &amp; 0 \\
+            &amp; 0 &amp;   &amp; 1 &amp;   &amp; 0 \\
+          1 &amp;   &amp; 9 &amp;   &amp; 9 &amp;   &amp; 1 \\
+            &amp; 0 &amp;   &amp; 1 &amp;   &amp; 0 \\
+            &amp;   &amp; 0 &amp;   &amp; 0 \\
+            &amp;   &amp;   &amp; 1
+        \end{matrix}
+      \end{gathered}
+    \end{equation}
+  </span>
+</span>
+Let&nbsp;$E$ be the flat vector bundle on&nbsp;$X$ associated to the unique irreducible two-dimensional representation&nbsp;$V$ of&nbsp;$Q_8$.
+To compute&nbsp;$\operatorname{Ext}^\bullet_X(E,E)$ we just take&nbsp;$Q_8$-invariants in&nbsp;$\mathrm{H}^\bullet(Y,\mathcal{O}_Y)\otimes\operatorname{End}(V)$.
+The action on the first factor is trivial, so by Schur's lemma we're left with&nbsp;$\mathbb{C}\oplus\mathbb{C}[-3]$.
+As the Serre functor is&nbsp;$[3]$, this makes&nbsp;$E$ a&nbsp;$3$-spherical object.</p>
+
+<p>And where does the&nbsp;$2$ come from this time?
+It's the rank!
+Pulling back to&nbsp;$Y$ trivialises&nbsp;$E$, so&nbsp;$\operatorname{ch}(E)=2$ in the rational Chow ring of&nbsp;$X$.
+By Riemann&ndash;Roch we get&nbsp;$\chi(F,E)=2\chi(F,\mathcal{O}_X)$ for every&nbsp;$F$,
+and a skyscraper sheaf gives&nbsp;$-2$.</p>
+
+<p>Unfortunately we can't get a&nbsp;$(-1)$-spherical object out of the same bundle by changing the grading.
+In the previous example we'd engineered the&nbsp;$\mathbb{G}_{\mathrm{m}}$-action to give&nbsp;$\operatorname{Ext}^3_X(E,E)$ weight&nbsp;$-4$,
+so that regrading would move its generator to degree&nbsp;$3-4=-1$.
+Here we simply can't get such an action.
+As&nbsp;$\mathrm{HH}^1(X)=0$, the Euler derivation of any extra grading acts trivially on the self-extensions of&nbsp;$E$.
+So the generator in degree&nbsp;$3$ stays put.</p>
