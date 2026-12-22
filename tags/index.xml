@@ -6,20 +6,34 @@
     <description>Recent content in Tags on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:53:00 +0100</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Algebraic Geometry</title>
       <link>https://pbelmans.ncag.info/tags/algebraic-geometry/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <pubDate>Tue, 22 Dec 2026 09:53:00 +0100</pubDate>
       <guid>https://pbelmans.ncag.info/tags/algebraic-geometry/</guid>
       <description></description>
     </item>
     <item>
       <title>Derived Categories</title>
       <link>https://pbelmans.ncag.info/tags/derived-categories/</link>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <pubDate>Tue, 22 Dec 2026 09:53:00 +0100</pubDate>
       <guid>https://pbelmans.ncag.info/tags/derived-categories/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hodge Diamond Cutter</title>
+      <link>https://pbelmans.ncag.info/tags/Hodge-diamond-cutter/</link>
+      <pubDate>Tue, 22 Dec 2026 09:53:00 +0100</pubDate>
+      <guid>https://pbelmans.ncag.info/tags/Hodge-diamond-cutter/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Vector Bundles</title>
+      <link>https://pbelmans.ncag.info/tags/vector-bundles/</link>
+      <pubDate>Tue, 22 Dec 2026 09:53:00 +0100</pubDate>
+      <guid>https://pbelmans.ncag.info/tags/vector-bundles/</guid>
       <description></description>
     </item>
     <item>
@@ -90,13 +104,6 @@
       <link>https://pbelmans.ncag.info/tags/homogeneous-varieties/</link>
       <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
       <guid>https://pbelmans.ncag.info/tags/homogeneous-varieties/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Vector Bundles</title>
-      <link>https://pbelmans.ncag.info/tags/vector-bundles/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://pbelmans.ncag.info/tags/vector-bundles/</guid>
       <description></description>
     </item>
     <item>
@@ -174,13 +181,6 @@
       <link>https://pbelmans.ncag.info/tags/Stacks-project/</link>
       <pubDate>Wed, 16 Aug 2023 00:00:00 +0000</pubDate>
       <guid>https://pbelmans.ncag.info/tags/Stacks-project/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Hodge Diamond Cutter</title>
-      <link>https://pbelmans.ncag.info/tags/Hodge-diamond-cutter/</link>
-      <pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate>
-      <guid>https://pbelmans.ncag.info/tags/Hodge-diamond-cutter/</guid>
       <description></description>
     </item>
     <item>
