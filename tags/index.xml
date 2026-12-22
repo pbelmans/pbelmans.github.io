@@ -6,13 +6,27 @@
     <description>Recent content in Tags on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Algebraic Geometry</title>
+      <link>https://pbelmans.ncag.info/tags/algebraic-geometry/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <guid>https://pbelmans.ncag.info/tags/algebraic-geometry/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Derived Categories</title>
       <link>https://pbelmans.ncag.info/tags/derived-categories/</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
       <guid>https://pbelmans.ncag.info/tags/derived-categories/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Intersection Theory</title>
+      <link>https://pbelmans.ncag.info/tags/intersection-theory/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <guid>https://pbelmans.ncag.info/tags/intersection-theory/</guid>
       <description></description>
     </item>
     <item>
@@ -65,24 +79,10 @@
       <description></description>
     </item>
     <item>
-      <title>Algebraic Geometry</title>
-      <link>https://pbelmans.ncag.info/tags/algebraic-geometry/</link>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://pbelmans.ncag.info/tags/algebraic-geometry/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Fanography</title>
       <link>https://pbelmans.ncag.info/tags/fanography/</link>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://pbelmans.ncag.info/tags/fanography/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Intersection Theory</title>
-      <link>https://pbelmans.ncag.info/tags/intersection-theory/</link>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://pbelmans.ncag.info/tags/intersection-theory/</guid>
       <description></description>
     </item>
     <item>

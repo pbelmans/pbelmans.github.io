@@ -3,27 +3,36 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://pbelmans.ncag.info/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/blog/2026/12/22/a-more-geometric-nongeometric-smooth-and-proper-category/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/algebraic-geometry/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/categories/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/derived-categories/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/intersection-theory/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/categories/mathematics/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
+  </url><url>
+    <loc>https://pbelmans.ncag.info/tags/</loc>
+    <lastmod>2026-12-22T00:00:00+01:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</loc>
     <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://pbelmans.ncag.info/tags/derived-categories/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/categories/mathematics/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://pbelmans.ncag.info/tags/quivers/</loc>
-    <lastmod>2026-12-21T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/tags/</loc>
     <lastmod>2026-12-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/tags/mirror-symmetry/</loc>
@@ -74,9 +83,6 @@
     <loc>https://pbelmans.ncag.info/blog/2026/09/25/completely-rigid-fanos/</loc>
     <lastmod>2026-09-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://pbelmans.ncag.info/tags/algebraic-geometry/</loc>
-    <lastmod>2026-09-11T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/09/11/rationality-hypersurfaces/</loc>
     <lastmod>2026-09-11T00:00:00+00:00</lastmod>
   </url><url>
@@ -118,9 +124,6 @@
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/07/02/fanography-static/</loc>
     <lastmod>2026-07-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://pbelmans.ncag.info/tags/intersection-theory/</loc>
-    <lastmod>2026-07-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://pbelmans.ncag.info/blog/2026/07/01/mori-mukai-determinant/</loc>
     <lastmod>2026-07-01T00:00:00+00:00</lastmod>

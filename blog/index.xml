@@ -6,8 +6,15 @@
     <description>Recent content in blog on Pieter Belmans</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://pbelmans.ncag.info/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A more geometric nongeometric smooth and proper category</title>
+      <link>https://pbelmans.ncag.info/blog/2026/12/22/a-more-geometric-nongeometric-smooth-and-proper-category/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <guid>https://pbelmans.ncag.info/blog/2026/12/22/a-more-geometric-nongeometric-smooth-and-proper-category/</guid>
+      <description>&lt;p&gt;I have quite a few things I should be doing before Christmas.&#xA;But I got nerd-sniped again, this time by&#xA;&lt;a href=&#34;https://hexagonmath.org/pdf/2612.05477v2&#34;&gt;Nongeometric smooth proper categories&lt;/a&gt;,&#xA;an LLM-generated manuscript contributed to Hexagon by Andy Jiang.&#xA;This led to &lt;strong&gt;&lt;a href=&#34;https://pbelmans.ncag.info/notes/non-geometric-dg-category.pdf&#34;&gt;a 12-page note&lt;/a&gt;&lt;/strong&gt;&#xA;involving two nodal plane cubics.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The question, asked by Dmitri Orlov in&#xA;&lt;a href=&#34;https://arxiv.org/abs/1402.7364&#34;&gt;Smooth and proper noncommutative schemes and gluing of DG categories&lt;/a&gt;,&#xA;is whether every smooth and proper dg category is &lt;em&gt;geometric&lt;/em&gt;,&#xA;i.e., whether it can be realised as an admissible subcategory of the derived category of a smooth projective variety.&#xA;The proposed counterexample has&amp;nbsp;$\mathrm{K}_{-1}=\mathbb{Z}/2\mathbb{Z}$.&#xA;As negative K-theory vanishes for smooth projective varieties,&#xA;and K-theory is additive for semiorthogonal decompositions,&#xA;this certainly does the trick.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Curves, quivers, (classical) generators, and unbounded Orlov spectra</title>
       <link>https://pbelmans.ncag.info/blog/2026/12/21/unbounded-orlov-spectra-of-quivers/</link>
